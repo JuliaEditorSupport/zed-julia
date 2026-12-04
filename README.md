@@ -100,7 +100,10 @@ unlike `.envrc` edits, those settings apply with an automatic server restart.
 
 ### Julia for JETLS
 
-JETLS supports [Julia](https://julialang.org/downloads) v1.12.2 through 1.14.x.
+JETLS supports [Julia](https://julialang.org/downloads) v1.12.2 through 1.13.x.
+Until Julia 1.14 is released, JETLS supports it on a best-effort basis, and
+only its latest prerelease at the time of each JETLS release; earlier 1.14
+prereleases are not supported.
 It also runs on Julia 1.15 nightly builds, but may break at any time as Julia
 changes. It does not support Julia 1.12.1 or earlier.
 
@@ -122,7 +125,8 @@ automatically:
         "binary": {
           "env": {
             // Optimized build of Julia 1.14, on which JETLS runs faster
-            // (requires juliaup v1.23 or later)
+            // (requires juliaup v1.23 or later; run `juliaup update` to keep
+            // it at the latest 1.14 prerelease, the only one JETLS supports)
             "JULIAUP_CHANNEL": "1.14+opt",
           },
         },
